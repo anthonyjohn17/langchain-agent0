@@ -1,0 +1,42 @@
+# AI Research Assistant Requirements
+# Install with: pip install -r requirements.txt
+
+# Core Streamlit and Web Framework
+streamlit>=1.28.0
+streamlit-option-menu>=0.3.6
+
+# Core LangChain dependencies
+langchain>=0.1.0
+langchain-openai>=0.0.5
+langchain-community>=0.0.10
+langchain-core>=0.1.0
+
+# LLM providers
+openai>=1.0.0
+anthropic>=0.7.0
+google-generativeai>=0.3.0
+
+# Vector stores and embeddings
+chromadb>=0.4.0
+faiss-cpu>=1.7.4
+
+# Utilities
+python-dotenv>=1.0.0
+pydantic>=2.0.0
+typing-extensions>=4.0.0
+
+# Enhanced UI dependencies
+plotly>=5.15.0
+altair>=5.0.0
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Optional: For advanced features
+# pinecone-client>=2.2.0  # If using Pinecone
+# weaviate-client>=3.25.0  # If using Weaviate
+# elasticsearch>=8.0.0  # If using Elasticsearch
+
+# Development and testing
+pytest>=7.0.0
+black>=23.0.0
+flake8>=6.0.0

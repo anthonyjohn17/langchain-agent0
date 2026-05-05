@@ -1,0 +1,29 @@
+# Requirements for LangGraph & LangSmith Tutorial
+# Install with: pip install -r requirements_langgraph_langsmith.txt
+
+# Core LangChain packages
+langchain>=0.1.0
+langchain-core>=0.1.0
+langchain-openai>=0.1.0
+
+# LangGraph for workflow orchestration
+langgraph>=0.2.0
+
+# LangSmith for observability and tracing
+langsmith>=0.1.0
+
+# OpenAI integration (for examples)
+openai>=1.0.0
+
+# Environment management
+python-dotenv>=1.0.0
+
+# Type hints support
+typing-extensions>=4.0.0
+
+# Async support
+asyncio-mqtt>=0.16.0
+
+# Optional: Additional LLM providers for testing
+# anthropic>=0.7.0  # For Claude models
+# google-generativeai>=0.3.0  # For Gemini models

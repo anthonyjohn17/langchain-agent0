@@ -1,0 +1,18 @@
+# OpenAI API Key
+OPENAI_API_KEY=your_openai_api_key_here
+
+# Anthropic API Key
+ANTHROPIC_API_KEY=your_anthropic_api_key_here
+
+# Google AI API Key
+GOOGLE_API_KEY=your_google_api_key_here
+
+# Hugging Face API Key (optional)
+HUGGINGFACE_API_KEY=your_huggingface_api_key_here
+
+# Pinecone API Key (for vector stores)
+PINECONE_API_KEY=your_pinecone_api_key_here
+PINECONE_ENVIRONMENT=your_pinecone_environment_here
+
+# Weights & Biases API Key (for experiment tracking)
+WANDB_API_KEY=your_wandb_api_key_here
